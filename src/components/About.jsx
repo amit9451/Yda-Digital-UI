@@ -37,11 +37,7 @@ export default function About() {
             <li>Innovation</li>
             <li>Collaboration</li>
             <li>Excellence</li>
-            <li>Excellence</li>
-
-            <li>Excellence</li>
-
-            <li>Excellence</li>
+           
           </ul>
         </div>
 
